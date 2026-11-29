@@ -1,7 +1,6 @@
 ---
 title: "Instrumentation is Easy in Golang"
 created: "2026-11-29"
-updated: "2026-11-29"
 description: "Unlike many other languages, instrumenting your Go code is easy! Learn how to parse your Go program as an Abstract Syntax Tree (AST), traversing that AST, and mutating the AST."
 image: "/go-instrumentation.png"
 categories:

@@ -1,6 +1,7 @@
 ---
 title: "I Built an HTTP Server From Scratch. Here's What I Learned."
 created: "2026-01-31"
+updated: "2026-11-29"
 description: "A reflection on my latest project: building an HTTP server from scratch based on the RFC 1945 specification."
 image: "/http-server.png"
 categories:
@@ -30,7 +31,7 @@ Content-Type: application/octet-stream
 Hello, World!
 ```
 
-This is what HTTP messages really look like under the hood. Truthfully, I had seen HTTP messages represented in this way previously, but it never occured to me that this is there actual form!
+This is what HTTP messages really look like under the hood. Truthfully, I had seen HTTP messages represented in this way previously, but it never occured to me that this is their actual form!
 
 This makes the role of an HTTP server more clear. When a client sends a request, a "good" HTTP server needs take the request, validate and parse it, and construct an in-memory representation such that developers can easily access the information they need.
 
